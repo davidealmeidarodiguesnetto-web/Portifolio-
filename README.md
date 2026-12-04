@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou [SEU NOME] 👋
+# Olá, eu sou Davi Netto 👋
 
 ### Desenvolvedor Python · Técnico em Informática · IA Local & Automação
 
