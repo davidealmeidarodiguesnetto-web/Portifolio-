@@ -79,7 +79,7 @@ Meu grande diferencial é o uso **avançado de Inteligência Artificial**: não 
 ### 🤖 NexusHub AI — Assistente Multi-IA (Voz & Texto)
 
 <div align="center">
-  <img src="imagens/nexushub-ai.png" alt="Tela de login do NexusHub AI" width="600">
+  <img src="nexushub-ai.png" alt="Tela de login do NexusHub AI" width="600">
 </div>
 
 Assistente de inteligência artificial para desktop que reúne várias IAs em uma única interface, com interação por **voz e texto**. Conta com sistema de **login e cadastro**, **limite diário de perguntas**, **configuração das chaves de API** de cada IA e **modo convidado**.
@@ -93,7 +93,7 @@ Assistente de inteligência artificial para desktop que reúne várias IAs em um
 ### 📰 Jornal Digital da Escola — EMED SENAC Jornal
 
 <div align="center">
-  <img src="imagens/jornal-escolar.png" alt="Página de uma matéria do Jornal EMED SENAC" width="800">
+  <img src="jornal-escolar.png" alt="Página de uma matéria do Jornal EMED SENAC" width="800">
 </div>
 
 Plataforma de jornal escolar em que as turmas publicam matérias e projetos. O site organiza o conteúdo por **turmas, categorias e professores**, mostra o autor de cada publicação e traz a indicação de aprovação pelo professor responsável.
