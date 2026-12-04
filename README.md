@@ -1,1 +1,120 @@
-# Portifolio-
+<div align="center">
+
+# Olá, eu sou [SEU NOME] 👋
+
+### Desenvolvedor Python · Técnico em Informática · IA Local & Automação
+
+*Unindo desenvolvimento, infraestrutura de TI e inteligência artificial para resolver problemas reais.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
+[![Email](https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL@exemplo.com)
+[![Portfólio](https://img.shields.io/badge/Portfólio-Visitar-111111?style=for-the-badge&logo=githubpages&logoColor=white)](https://SEU-USUARIO.github.io)
+
+</div>
+
+---
+
+## 🚀 Sobre mim
+
+Sou **Técnico em Informática** e **Técnico em Multimídia**, com formação complementar em **Desenvolvimento de Liderança**. Minha base mistura duas frentes que raramente andam juntas: **programação** (Python como foco) e **infraestrutura de TI** (Windows Server, redes LAN e fundamentos Cisco).
+
+Isso me permite entender o problema de ponta a ponta: do código que roda na máquina até a rede e o hardware que sustentam o sistema.
+
+Meu grande diferencial é o uso **avançado de Inteligência Artificial**: não só consumo ferramentas prontas, como **configuro e executo modelos de IA localmente (LLMs locais)**, criando automações e assistentes que funcionam na própria máquina, com mais privacidade e controle.
+
+🎯 **Estou em busca de oportunidade como:** Desenvolvedor Júnior · Técnico de TI · Suporte / Assistente de TI
+
+---
+
+## 🤖 Diferencial: IA Local e Automação
+
+- Configuração e execução de **LLMs locais** em hardware próprio
+- Desenvolvimento de **assistentes de IA em Python** com interface gráfica
+- **Automações** de tarefas repetitivas com scripts
+- Uso estratégico de IA para acelerar desenvolvimento, estudo e resolução de problemas
+- Foco em **privacidade e autonomia**: soluções que rodam sem depender de serviços externos
+
+---
+
+## 🛠️ Tecnologias e Ferramentas
+
+**Programação e Desenvolvimento**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CustomTkinter](https://img.shields.io/badge/CustomTkinter-2B2B2B?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+**Infraestrutura, Redes e Suporte**
+
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Redes LAN](https://img.shields.io/badge/Redes_LAN-4CAF50?style=for-the-badge&logo=wireshark&logoColor=white)
+![Hardware](https://img.shields.io/badge/Manutenção_de_Hardware-555555?style=for-the-badge&logo=intel&logoColor=white)
+
+**Inteligência Artificial**
+
+![LLMs Locais](https://img.shields.io/badge/LLMs_Locais-7B2CBF?style=for-the-badge&logo=openai&logoColor=white)
+![Automação](https://img.shields.io/badge/Automação-FF6F00?style=for-the-badge&logo=zapier&logoColor=white)
+
+---
+
+## 🧰 O que eu faço
+
+| Área | Competências |
+|------|--------------|
+| **Desenvolvimento** | Scripts e aplicações em Python, interfaces gráficas com CustomTkinter, páginas com HTML, CSS e JavaScript, versionamento com Git/GitHub |
+| **Infraestrutura** | Administração de Windows Server, redes locais (LAN), configuração e fundamentos de redes Cisco |
+| **Suporte Técnico** | Manutenção de hardware, diagnóstico e resolução de problemas, rotinas padrão de suporte de TI |
+| **Inteligência Artificial** | LLMs locais, assistentes personalizados, automações e engenharia de prompts |
+| **Liderança** | Comunicação, organização de equipes e condução de projetos |
+
+---
+
+## 📌 Projetos em Destaque
+
+> Os detalhes de cada projeto serão adicionados aqui.
+
+<!-- Modelo para cada projeto:
+
+### 🔹 Nome do Projeto
+Descrição curta do que faz e qual problema resolve.
+**Tecnologias:** Python · CustomTkinter · ...
+[Ver repositório](link)
+
+-->
+
+---
+
+## 🎓 Formação
+
+- 🖥️ **Técnico em Informática (TI)**
+- 🎬 **Técnico em Multimídia**
+- 🤝 **Curso de Desenvolvimento de Liderança**
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+![Estatísticas](https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
+![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 📫 Vamos conversar?
+
+Estou aberto a oportunidades e a novas conexões. Se o seu time busca alguém que une **código, infraestrutura e IA**, vou adorar conversar.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:SEU-EMAIL@exemplo.com)
+
+</div>
